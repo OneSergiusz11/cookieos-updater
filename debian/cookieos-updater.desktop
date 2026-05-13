@@ -1,0 +1,17 @@
+#!/usr/bin/env xdg-open
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=CookieOS Updater
+GenericName=System Updater
+Comment=Aktualizuj CookieOS z GitHub Releases
+
+Exec=pkexec env DISPLAY=$DISPLAY XAUTHORITY=$XAUTHORITY /usr/bin/cookieos-updater
+Icon=system-software-update
+
+Terminal=false
+Categories=System;Settings;
+Keywords=update;system;cookieos;
+
+StartupNotify=true
+NoDisplay=false
